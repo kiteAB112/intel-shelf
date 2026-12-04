@@ -10,16 +10,16 @@
 
 | 来源 | 用途 / 限制 | 获取 | 内容 | 新鲜度 | 检查时间 |
 |---|---|---|---|---|---|
-| [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [数据入口](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json) | 已知利用漏洞及收录日期；未收录不代表未被利用；cisa.gov 直接入口在本执行环境返回 403（Akamai WAF 拦截），官方镜像见 mirror_endpoint | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-04T07:57:06.408528+00:00 |
+| [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [数据入口](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json) | 已知利用漏洞及收录日期；未收录不代表未被利用；cisa.gov 直接入口在本执行环境返回 403（Akamai WAF 拦截），官方镜像见 mirror_endpoint | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-04T20:52:30.670378+00:00 |
 | [CIRCL Vulnerability-Lookup](https://vulnerability.circl.lu/) · [数据入口](https://vulnerability.circl.lu/api/vulnerability/CVE-2024-3400) | 按CVE查询跨来源记录、受影响产品和原始引用；可作NVD不可达时补充；维护探针只验证单条记录；转引CNA等数据，不是独立利用证据；不保证IOC/评论齐全 | 获取成功 | 基础解析通过 | 未知 | 2026-12-04T07:57:06.408528+00:00 |
 
 ## 攻击活动与研究报告
 
 | 来源 | 用途 / 限制 | 获取 | 内容 | 新鲜度 | 检查时间 |
 |---|---|---|---|---|---|
-| [Unit 42](https://unit42.paloaltonetworks.com/) · [数据入口](https://unit42.paloaltonetworks.com/feed/) | 攻击活动、漏洞利用与 IOC 报告；按文章判断原始观测和引用关系 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-04T07:57:06.408528+00:00 |
-| [Cisco Talos](https://blog.talosintelligence.com/) · [数据入口](https://blog.talosintelligence.com/rss/) | 威胁研究及事件响应报告；不保证每个 CVE 均有覆盖 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-04T07:57:06.408528+00:00 |
-| [Check Point Research](https://research.checkpoint.com/) · [数据入口](https://research.checkpoint.com/feed/) | 恶意软件、活动与漏洞研究；报告发布时间不等于攻击发生时间 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-04T07:57:06.408528+00:00 |
+| [Unit 42](https://unit42.paloaltonetworks.com/) · [数据入口](https://unit42.paloaltonetworks.com/feed/) | 攻击活动、漏洞利用与 IOC 报告；按文章判断原始观测和引用关系 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-04T20:52:30.670378+00:00 |
+| [Cisco Talos](https://blog.talosintelligence.com/) · [数据入口](https://blog.talosintelligence.com/rss/) | 威胁研究及事件响应报告；不保证每个 CVE 均有覆盖 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-04T20:52:30.670378+00:00 |
+| [Check Point Research](https://research.checkpoint.com/) · [数据入口](https://research.checkpoint.com/feed/) | 恶意软件、活动与漏洞研究；报告发布时间不等于攻击发生时间 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-04T20:52:30.670378+00:00 |
 
 ## 入侵过程与狩猎线索
 
@@ -31,21 +31,21 @@
 
 | 来源 | 用途 / 限制 | 获取 | 内容 | 新鲜度 | 检查时间 |
 |---|---|---|---|---|---|
-| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) · [数据入口](https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv) | 社区发布的 IP/域名/URL/MD5/SHA256；带发布者、报告时间和原帖引用；API 本地返回403；暂用官方发布的周度CSV；报告不等于恶意性验证，哈希情报不等同样本分析 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-04T07:57:06.408528+00:00 |
+| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) · [数据入口](https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv) | 社区发布的 IP/域名/URL/MD5/SHA256；带发布者、报告时间和原帖引用；API 本地返回403；暂用官方发布的周度CSV；报告不等于恶意性验证，哈希情报不等同样本分析 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-04T20:52:30.670378+00:00 |
 | [C2IntelFeeds（非商业研究）](https://github.com/drb-ra/C2IntelFeeds) · [数据入口](https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/IPC2s-30day.csv) | 上游 verified 类别的30天C2 IP列表，附C2工具/指纹标签；CC BY-NC-SA 4.0；不可据此直接用于公司；本CSV无逐条时间或原始报告，指纹命中可能误报 | 获取成功 | 基础解析通过 | 未知 | 2026-12-04T07:57:06.408528+00:00 |
 
 ## 文件与恶意样本
 
 | 来源 | 用途 / 限制 | 获取 | 内容 | 新鲜度 | 检查时间 |
 |---|---|---|---|---|---|
-| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) · [数据入口](https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv) | 社区发布的 IP/域名/URL/MD5/SHA256；带发布者、报告时间和原帖引用；API 本地返回403；暂用官方发布的周度CSV；报告不等于恶意性验证，哈希情报不等同样本分析 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-04T07:57:06.408528+00:00 |
+| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) · [数据入口](https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv) | 社区发布的 IP/域名/URL/MD5/SHA256；带发布者、报告时间和原帖引用；API 本地返回403；暂用官方发布的周度CSV；报告不等于恶意性验证，哈希情报不等同样本分析 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-04T20:52:30.670378+00:00 |
 
 ## 钓鱼
 
 | 来源 | 用途 / 限制 | 获取 | 内容 | 新鲜度 | 检查时间 |
 |---|---|---|---|---|---|
-| [OpenPhish Community](https://www.openphish.com/phishing_feeds.html) · [数据入口](https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt) | 有限覆盖的钓鱼 URL 集合；社区版标示 12 小时更新；无逐条观测时间；需核对条款 | 获取成功 | 基础解析通过 | 未知 | 2026-12-04T07:57:06.408528+00:00 |
-| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) · [数据入口](https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv) | 社区发布的 IP/域名/URL/MD5/SHA256；带发布者、报告时间和原帖引用；API 本地返回403；暂用官方发布的周度CSV；报告不等于恶意性验证，哈希情报不等同样本分析 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-04T07:57:06.408528+00:00 |
+| [OpenPhish Community](https://www.openphish.com/phishing_feeds.html) · [数据入口](https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt) | 有限覆盖的钓鱼 URL 集合；社区版标示 12 小时更新；无逐条观测时间；需核对条款 | 获取成功 | 基础解析通过 | 未知 | 2026-12-04T20:52:30.670378+00:00 |
+| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) · [数据入口](https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv) | 社区发布的 IP/域名/URL/MD5/SHA256；带发布者、报告时间和原帖引用；API 本地返回403；暂用官方发布的周度CSV；报告不等于恶意性验证，哈希情报不等同样本分析 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-04T20:52:30.670378+00:00 |
 
 ## 厂商安全公告
 
@@ -70,16 +70,16 @@
 - CISA KEV：Zoho ManageEngine Desktop Central File Upload Vulnerability
 - Unit 42：[The Risk of Consumer-to-Corporate Re-Sent Emails](https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/)
 - Cisco Talos：[The Good Chocolate](https://blog.talosintelligence.com/the-good-chocolate/)
-- Check Point Research：[30th November – Threat Intelligence Report](https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/)
+- Check Point Research：[Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players](https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/)
 - The DFIR Report：[BengalSEO Part 1: Anatomy of the Operation](https://thedfirreport.com/2026/08/24/bengalseo-part-1-anatomy-of-the-operation/)
-- TweetFeed：`69d2ee46cdd097ae1a4e1f2f15417add`
+- TweetFeed：`f05d33fd35e0192670b93f1748888b9c9f3538704aa75ada0949bfc132989873`
 - C2IntelFeeds（非商业研究）：`1[.]117[.]74[.]144`
 
 ## 恶意指标数据核验
 
 | 来源 | 有效记录/去重指标/剔除条数 | 类型分布 | 时间含义与最新日期 | 原始引用条数 |
 |---|---|---|---|---|
-| TweetFeed | 1898/1826/0 | {'domain': 624, 'url': 833, 'ip': 235, 'sha256': 173, 'md5': 33} | report-time / 2026-12-04T07:19:21+00:00 | 1898 |
+| TweetFeed | 2217/2143/0 | {'domain': 720, 'url': 968, 'ip': 278, 'sha256': 204, 'md5': 47} | report-time / 2026-12-04T20:39:33+00:00 | 2217 |
 | C2IntelFeeds（非商业研究） | 215/215/0 | {'ip': 215} | not-provided / 未知 | 0 |
 | Feodo Tracker（历史参考） | 5/5/0 | {'ip': 5} | last-online / 2026-03-12T00:00:00+00:00 | 0 |
 
