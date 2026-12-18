@@ -5,23 +5,23 @@
 ## 来源状态
 
 <!-- intel-shelf-status:start -->
-最近完整检查：**2026-12-17 22:07 UTC** · [运行记录](https://github.com/kiteAB112/intel-shelf/actions/runs/50169206950) · 代码 `a4587a3`
+最近完整检查：**2026-12-18 05:25 UTC** · [运行记录](https://github.com/kiteAB112/intel-shelf/actions/runs/50232163288) · 代码 `c331801`
 
 已接入 **11** · 入口可读取 **10** · 维护待办 **0**
 
 | 来源 | 类别 | 状态 | 最近检查 · UTC |
 |---|---|---|---|
-| [NVD](https://nvd.nist.gov/) | 漏洞基础与已知利用 | 入口可读取 · 时效未知 | 12-17 05:54 |
-| [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | 漏洞基础与已知利用 | 入口可读取 | 12-17 13:08 |
-| [Unit 42](https://unit42.paloaltonetworks.com/) | 攻击活动与研究报告 | 入口可读取 | 12-17 13:08 |
-| [Cisco Talos](https://blog.talosintelligence.com/) | 攻击活动与研究报告 | 入口可读取 | 12-17 13:08 |
-| [Check Point Research](https://research.checkpoint.com/) | 攻击活动与研究报告 | 入口可读取 | 12-17 13:08 |
-| [The DFIR Report](https://thedfirreport.com/) | 入侵过程与狩猎线索 | 入口可读取 | 12-17 05:54 |
-| [OpenPhish Community](https://www.openphish.com/phishing_feeds.html) | 钓鱼 | 入口可读取 · 时效未知 | 12-17 13:08 |
-| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) | 恶意基础设施与载荷地址 | 入口可读取 | 12-17 22:07 |
-| [C2IntelFeeds（非商业研究）](https://github.com/drb-ra/C2IntelFeeds) | 恶意基础设施与载荷地址 | 入口可读取 · 时效未知 | 12-17 05:54 |
-| [Feodo Tracker（历史参考）](https://feodotracker.abuse.ch/blocklist/) | 恶意基础设施与载荷地址 | 仅历史参考 | 12-17 05:54 |
-| [CIRCL Vulnerability-Lookup](https://vulnerability.circl.lu/) | 漏洞基础与已知利用 | 入口可读取 · 时效未知 | 12-17 05:54 |
+| [NVD](https://nvd.nist.gov/) | 漏洞基础与已知利用 | 入口可读取 · 时效未知 | 12-18 05:25 |
+| [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | 漏洞基础与已知利用 | 入口可读取 | 12-18 05:25 |
+| [Unit 42](https://unit42.paloaltonetworks.com/) | 攻击活动与研究报告 | 入口可读取 | 12-18 05:25 |
+| [Cisco Talos](https://blog.talosintelligence.com/) | 攻击活动与研究报告 | 入口可读取 | 12-18 05:25 |
+| [Check Point Research](https://research.checkpoint.com/) | 攻击活动与研究报告 | 入口可读取 | 12-18 05:25 |
+| [The DFIR Report](https://thedfirreport.com/) | 入侵过程与狩猎线索 | 入口可读取 | 12-18 05:25 |
+| [OpenPhish Community](https://www.openphish.com/phishing_feeds.html) | 钓鱼 | 入口可读取 · 时效未知 | 12-18 05:25 |
+| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) | 恶意基础设施与载荷地址 | 入口可读取 | 12-18 05:25 |
+| [C2IntelFeeds（非商业研究）](https://github.com/drb-ra/C2IntelFeeds) | 恶意基础设施与载荷地址 | 入口可读取 · 时效未知 | 12-18 05:25 |
+| [Feodo Tracker（历史参考）](https://feodotracker.abuse.ch/blocklist/) | 恶意基础设施与载荷地址 | 仅历史参考 | 12-18 05:25 |
+| [CIRCL Vulnerability-Lookup](https://vulnerability.circl.lu/) | 漏洞基础与已知利用 | 入口可读取 · 时效未知 | 12-18 05:25 |
 
 <details>
 <summary>待接入 / 人工参考</summary>
