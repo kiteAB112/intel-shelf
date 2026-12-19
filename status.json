@@ -310,7 +310,7 @@
     "id": "threatfox",
     "check_origin": "local",
     "alerts": [],
-    "evaluated_at": "2026-12-19T12:11:12.401770+00:00",
+    "evaluated_at": "2026-12-19T17:07:10.706451+00:00",
     "access": "needs-auth-or-access-review",
     "content": "not-checked",
     "freshness": "unknown"
@@ -319,7 +319,7 @@
     "id": "urlhaus",
     "check_origin": "local",
     "alerts": [],
-    "evaluated_at": "2026-12-19T12:11:12.401770+00:00",
+    "evaluated_at": "2026-12-19T17:07:10.706451+00:00",
     "access": "needs-auth-or-access-review",
     "content": "not-checked",
     "freshness": "unknown"
@@ -328,7 +328,7 @@
     "id": "malwarebazaar",
     "check_origin": "local",
     "alerts": [],
-    "evaluated_at": "2026-12-19T12:11:12.401770+00:00",
+    "evaluated_at": "2026-12-19T17:07:10.706451+00:00",
     "access": "needs-auth-or-access-review",
     "content": "not-checked",
     "freshness": "unknown"
@@ -676,7 +676,7 @@
     "id": "paloalto-psirt",
     "check_origin": "local",
     "alerts": [],
-    "evaluated_at": "2026-12-19T12:11:12.401770+00:00",
+    "evaluated_at": "2026-12-19T17:07:10.706451+00:00",
     "access": "manual-reference",
     "content": "not-checked",
     "freshness": "unknown"
