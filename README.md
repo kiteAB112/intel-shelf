@@ -5,7 +5,7 @@
 ## 来源状态
 
 <!-- intel-shelf-status:start -->
-最近完整检查：**2026-12-19 12:11 UTC** · [运行记录](https://github.com/kiteAB112/intel-shelf/actions/runs/50485725817) · 代码 `78f0d3e`
+最近完整检查：**2026-12-19 17:07 UTC** · [运行记录](https://github.com/kiteAB112/intel-shelf/actions/runs/50515147670) · 代码 `09d02a1`
 
 已接入 **11** · 入口可读取 **10** · 维护待办 **0**
 
