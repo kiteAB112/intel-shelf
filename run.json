@@ -1,26 +1,21 @@
 {
   "schema_version": 2,
-  "run_id": "50936846125",
+  "run_id": "51076865606",
   "run_kind": "scheduled",
   "status": "completed",
-  "started_at": "2026-12-22T00:37:56.673851+00:00",
-  "finished_at": "2026-12-22T00:37:58.798134+00:00",
-  "code_sha": "82b2f276e8539cc3c7c37ec47c0f1e50f283e334",
+  "started_at": "2026-12-22T14:03:26.992393+00:00",
+  "finished_at": "2026-12-22T14:03:28.154112+00:00",
+  "code_sha": "69bd64463979336f731f7559aaad16a6318050df",
   "catalog_sha256": "e85c8134b8ce8ec55c0fecbae3b00dbd3171afac0cebcd35f9248e5123b526f3",
   "check_origin": "github-actions",
   "checked_sources": [
-    "nvd",
     "cisa-kev",
     "unit42",
     "talos",
     "checkpoint",
-    "dfir-report",
     "openphish",
-    "tweetfeed",
-    "c2intel",
-    "feodo",
-    "circl"
+    "tweetfeed"
   ],
-  "live_check_passed": false,
-  "workflow_url": "https://github.com/kiteAB112/intel-shelf/actions/runs/50936846125"
+  "live_check_passed": true,
+  "workflow_url": "https://github.com/kiteAB112/intel-shelf/actions/runs/51076865606"
 }
