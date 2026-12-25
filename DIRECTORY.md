@@ -32,21 +32,21 @@
 
 | 来源 | 用途 / 限制 | 获取 | 内容 | 新鲜度 | 检查时间 |
 |---|---|---|---|---|---|
-| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) · [数据入口](https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv) | 社区发布的 IP/域名/URL/MD5/SHA256；带发布者、报告时间和原帖引用；API 本地返回403；暂用官方发布的周度CSV；报告不等于恶意性验证，哈希情报不等同样本分析 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-25T13:49:22.471140+00:00 |
+| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) · [数据入口](https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv) | 社区发布的 IP/域名/URL/MD5/SHA256；带发布者、报告时间和原帖引用；API 本地返回403；暂用官方发布的周度CSV；报告不等于恶意性验证，哈希情报不等同样本分析 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-25T22:57:13.090525+00:00 |
 | [C2IntelFeeds（非商业研究）](https://github.com/drb-ra/C2IntelFeeds) · [数据入口](https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/IPC2s-30day.csv) | 上游 verified 类别的30天C2 IP列表，附C2工具/指纹标签；CC BY-NC-SA 4.0；不可据此直接用于公司；本CSV无逐条时间或原始报告，指纹命中可能误报 | 获取成功 | 基础解析通过 | 未知 | 2026-12-25T06:02:01.299627+00:00 |
 
 ## 文件与恶意样本
 
 | 来源 | 用途 / 限制 | 获取 | 内容 | 新鲜度 | 检查时间 |
 |---|---|---|---|---|---|
-| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) · [数据入口](https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv) | 社区发布的 IP/域名/URL/MD5/SHA256；带发布者、报告时间和原帖引用；API 本地返回403；暂用官方发布的周度CSV；报告不等于恶意性验证，哈希情报不等同样本分析 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-25T13:49:22.471140+00:00 |
+| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) · [数据入口](https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv) | 社区发布的 IP/域名/URL/MD5/SHA256；带发布者、报告时间和原帖引用；API 本地返回403；暂用官方发布的周度CSV；报告不等于恶意性验证，哈希情报不等同样本分析 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-25T22:57:13.090525+00:00 |
 
 ## 钓鱼
 
 | 来源 | 用途 / 限制 | 获取 | 内容 | 新鲜度 | 检查时间 |
 |---|---|---|---|---|---|
 | [OpenPhish Community](https://www.openphish.com/phishing_feeds.html) · [数据入口](https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt) | 有限覆盖的钓鱼 URL 集合；社区版标示 12 小时更新；无逐条观测时间；需核对条款 | 获取成功 | 基础解析通过 | 未知 | 2026-12-25T13:49:22.471140+00:00 |
-| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) · [数据入口](https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv) | 社区发布的 IP/域名/URL/MD5/SHA256；带发布者、报告时间和原帖引用；API 本地返回403；暂用官方发布的周度CSV；报告不等于恶意性验证，哈希情报不等同样本分析 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-25T13:49:22.471140+00:00 |
+| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) · [数据入口](https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv) | 社区发布的 IP/域名/URL/MD5/SHA256；带发布者、报告时间和原帖引用；API 本地返回403；暂用官方发布的周度CSV；报告不等于恶意性验证，哈希情报不等同样本分析 | 获取成功 | 基础解析通过 | 复核窗口内 | 2026-12-25T22:57:13.090525+00:00 |
 
 ## 厂商安全公告
 
@@ -73,14 +73,14 @@
 - Cisco Talos：[Pour one out for our incident response friends](https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/)
 - Check Point Research：[21st December– Threat Intelligence Report](https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/)
 - The DFIR Report：[CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware](https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/)
-- TweetFeed：`needle[.]483rm5yr[.]cyou`
+- TweetFeed：`harder-smoke-transparent-index[.]trycloudflare[.]com`
 - C2IntelFeeds（非商业研究）：`1[.]117[.]74[.]144`
 
 ## 恶意指标数据核验
 
 | 来源 | 有效记录/去重指标/剔除条数 | 类型分布 | 时间含义与最新日期 | 原始引用条数 |
 |---|---|---|---|---|
-| TweetFeed | 2592/2491/0 | {'domain': 732, 'url': 1110, 'ip': 447, 'sha256': 244, 'md5': 59} | report-time / 2026-12-25T13:13:22+00:00 | 2592 |
+| TweetFeed | 2639/2534/0 | {'domain': 747, 'url': 1130, 'ip': 453, 'sha256': 249, 'md5': 60} | report-time / 2026-12-25T22:19:53+00:00 | 2639 |
 | C2IntelFeeds（非商业研究） | 202/202/0 | {'ip': 202} | not-provided / 未知 | 0 |
 | Feodo Tracker（历史参考） | 5/5/0 | {'ip': 5} | last-online / 2026-03-12T00:00:00+00:00 | 0 |
 
