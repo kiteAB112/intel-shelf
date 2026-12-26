@@ -310,7 +310,7 @@
     "id": "threatfox",
     "check_origin": "local",
     "alerts": [],
-    "evaluated_at": "2026-12-26T13:06:22.253679+00:00",
+    "evaluated_at": "2026-12-26T21:51:16.702080+00:00",
     "access": "needs-auth-or-access-review",
     "content": "not-checked",
     "freshness": "unknown"
@@ -319,7 +319,7 @@
     "id": "urlhaus",
     "check_origin": "local",
     "alerts": [],
-    "evaluated_at": "2026-12-26T13:06:22.253679+00:00",
+    "evaluated_at": "2026-12-26T21:51:16.702080+00:00",
     "access": "needs-auth-or-access-review",
     "content": "not-checked",
     "freshness": "unknown"
@@ -328,7 +328,7 @@
     "id": "malwarebazaar",
     "check_origin": "local",
     "alerts": [],
-    "evaluated_at": "2026-12-26T13:06:22.253679+00:00",
+    "evaluated_at": "2026-12-26T21:51:16.702080+00:00",
     "access": "needs-auth-or-access-review",
     "content": "not-checked",
     "freshness": "unknown"
@@ -374,14 +374,14 @@
   },
   "tweetfeed": {
     "id": "tweetfeed",
-    "checked_at": "2026-12-26T13:06:22.253679+00:00",
+    "checked_at": "2026-12-26T21:51:16.702080+00:00",
     "check_origin": "github-actions",
     "alerts": [],
-    "run_id": "51951927606",
-    "next_due_at": "2026-12-26T18:00:00+00:00",
+    "run_id": "52013881127",
+    "next_due_at": "2026-12-27T00:00:00+00:00",
     "request_attempts": [
       {
-        "started_at": "2026-12-26T13:06:22.786571+00:00",
+        "started_at": "2026-12-26T21:51:16.714470+00:00",
         "requested_url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv",
         "route": "direct",
         "timeout_seconds": 25,
@@ -389,82 +389,73 @@
         "final_url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv",
         "content_type": "text/plain; charset=utf-8",
         "outcome": "received",
-        "bytes_read": 296633,
+        "bytes_read": 305150,
         "body_file": "evidence/tweetfeed/attempt-1.response",
-        "body_sha256": "4063724c850e612f3230ebb2924db61e468f846a38a8b516d406b743e506f4c7",
-        "at": "2026-12-26T13:06:22.826777+00:00",
-        "elapsed_ms": 40
+        "body_sha256": "76fb665c66fa4c062eaa1ec590a1fb5c2302412c3c3f9b546b524ebdcfc17f74",
+        "at": "2026-12-26T21:51:16.895053+00:00",
+        "elapsed_ms": 181
       }
     ],
     "access": "reachable",
     "consecutive_failures": 0,
-    "count": 2448,
+    "count": 2512,
     "samples": [
       {
         "type": "domain",
-        "value": "hzzdqc[.]com",
-        "reported_at": "2026-12-26 10:31:45",
-        "reporter": "masaomi346",
-        "tags": [
-          "#malware",
-          "#phishing"
-        ],
-        "reference": "https://x.com/masaomi346/status/2136771943533875518",
+        "value": "eight[.]zendesk[.]com",
+        "reported_at": "2026-12-26 21:16:37",
+        "reporter": "smica83",
+        "tags": [],
+        "reference": "https://x.com/smica83/status/2136934230739534083",
         "observed_at": null,
         "current_validity": "unknown",
         "validation_error": null
       },
       {
         "type": "url",
-        "value": "hxxps://hzzdqc[.]com",
-        "reported_at": "2026-12-26 10:31:45",
-        "reporter": "masaomi346",
-        "tags": [
-          "#malware",
-          "#phishing"
-        ],
-        "reference": "https://x.com/masaomi346/status/2136771943533875518",
+        "value": "hxxps://eight[.]zendesk[.]com/sc/attachments/v2/01M9Y00REDHZGG3DGXN6XR3G01/18[.]txt",
+        "reported_at": "2026-12-26 21:16:37",
+        "reporter": "smica83",
+        "tags": [],
+        "reference": "https://x.com/smica83/status/2136934230739534083",
         "observed_at": null,
         "current_validity": "unknown",
         "validation_error": null
       },
       {
         "type": "sha256",
-        "value": "5334b9eb40c38e23d17e047ed0ebb2cb5c435c41ce3208146be40def425e460c",
-        "reported_at": "2026-12-26 10:31:45",
-        "reporter": "masaomi346",
-        "tags": [
-          "#malware",
-          "#phishing"
-        ],
-        "reference": "https://x.com/masaomi346/status/2136771943533875518",
+        "value": "82b9f50f6b75acfa3508c1d89c0501142dad00456333e35dff167253294f1eb4",
+        "reported_at": "2026-12-26 21:16:37",
+        "reporter": "smica83",
+        "tags": [],
+        "reference": "https://x.com/smica83/status/2136934230739534083",
         "observed_at": null,
         "current_validity": "unknown",
         "validation_error": null
       }
     ],
-    "latest_item_at": "2026-12-26T10:31:45+00:00",
-    "sha256": "4063724c850e612f3230ebb2924db61e468f846a38a8b516d406b743e506f4c7",
+    "latest_item_at": "2026-12-26T21:16:37+00:00",
+    "sha256": "76fb665c66fa4c062eaa1ec590a1fb5c2302412c3c3f9b546b524ebdcfc17f74",
     "changed": true,
-    "last_content_change_at": "2026-12-26T13:06:22.253679+00:00",
+    "last_content_change_at": "2026-12-26T21:51:16.702080+00:00",
     "freshness": "within-window",
     "content": "valid",
-    "last_success_at": "2026-12-26T13:06:22.253679+00:00",
+    "last_success_at": "2026-12-26T21:51:16.702080+00:00",
     "indicator_types": {
-      "domain": 693,
-      "url": 1053,
-      "sha256": 202,
-      "ip": 441,
-      "md5": 59
+      "domain": 708,
+      "url": 1082,
+      "sha256": 213,
+      "ip": 449,
+      "md5": 60
     },
     "time_basis": "report-time",
     "upstream_status_counts": {},
-    "reference_count": 2448,
-    "total_record_count": 2448,
+    "reference_count": 2512,
+    "total_record_count": 2512,
     "rejected_record_count": 0,
     "rejected_samples": [],
-    "record_count": 2448,
-    "unique_indicator_count": 2359,
+    "record_count": 2512,
+    "unique_indicator_count": 2423,
     "alert_streaks": {},
     "http_status": 200,
     "final_url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv"
@@ -673,7 +664,7 @@
     "id": "paloalto-psirt",
     "check_origin": "local",
     "alerts": [],
-    "evaluated_at": "2026-12-26T13:06:22.253679+00:00",
+    "evaluated_at": "2026-12-26T21:51:16.702080+00:00",
     "access": "manual-reference",
     "content": "not-checked",
     "freshness": "unknown"
