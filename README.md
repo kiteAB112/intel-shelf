@@ -5,7 +5,7 @@
 ## 来源状态
 
 <!-- intel-shelf-status:start -->
-最近完整检查：**2026-12-27 13:20 UTC** · [运行记录](https://github.com/kiteAB112/intel-shelf/actions/runs/52114638295) · 代码 `dbbb041`
+最近完整检查：**2026-12-27 22:17 UTC** · [运行记录](https://github.com/kiteAB112/intel-shelf/actions/runs/52180013160) · 代码 `336cdf5`
 
 已接入 **11** · 入口可读取 **10** · 维护待办 **0**
 
@@ -18,7 +18,7 @@
 | [Check Point Research](https://research.checkpoint.com/) | 攻击活动与研究报告 | 入口可读取 | 12-27 13:20 |
 | [The DFIR Report](https://thedfirreport.com/) | 入侵过程与狩猎线索 | 入口可读取 | 12-27 05:47 |
 | [OpenPhish Community](https://www.openphish.com/phishing_feeds.html) | 钓鱼 | 入口可读取 · 时效未知 | 12-27 13:20 |
-| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) | 恶意基础设施与载荷地址 | 入口可读取 | 12-27 13:20 |
+| [TweetFeed](https://github.com/0xDanielLopez/TweetFeed) | 恶意基础设施与载荷地址 | 入口可读取 | 12-27 22:17 |
 | [C2IntelFeeds（非商业研究）](https://github.com/drb-ra/C2IntelFeeds) | 恶意基础设施与载荷地址 | 入口可读取 · 时效未知 | 12-27 05:47 |
 | [Feodo Tracker（历史参考）](https://feodotracker.abuse.ch/blocklist/) | 恶意基础设施与载荷地址 | 仅历史参考 | 12-27 05:47 |
 | [CIRCL Vulnerability-Lookup](https://vulnerability.circl.lu/) | 漏洞基础与已知利用 | 入口可读取 · 时效未知 | 12-27 05:47 |
