@@ -1,14 +1,14 @@
 {
   "nvd": {
     "id": "nvd",
-    "checked_at": "2026-12-27T05:47:24.306628+00:00",
+    "checked_at": "2026-12-28T06:38:33.125132+00:00",
     "check_origin": "github-actions",
     "alerts": [],
-    "run_id": "52064754976",
-    "next_due_at": "2026-12-28T00:00:00+00:00",
+    "run_id": "52241043548",
+    "next_due_at": "2026-12-29T00:00:00+00:00",
     "request_attempts": [
       {
-        "started_at": "2026-12-27T05:47:24.321162+00:00",
+        "started_at": "2026-12-28T06:38:33.137541+00:00",
         "requested_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=1",
         "route": "direct",
         "timeout_seconds": 25,
@@ -18,9 +18,9 @@
         "outcome": "received",
         "bytes_read": 2517,
         "body_file": "evidence/nvd/attempt-1.response",
-        "body_sha256": "abb8445bb6c910006a0b331d79036a2c28a23750aef98ff2efc102bb57df7f66",
-        "at": "2026-12-27T05:47:24.380926+00:00",
-        "elapsed_ms": 60
+        "body_sha256": "8b65ad3eba56ade688e81bba16bd41ba845ac9bc0b759aace6c13477f6439909",
+        "at": "2026-12-28T06:38:33.280078+00:00",
+        "elapsed_ms": 143
       }
     ],
     "access": "reachable",
@@ -33,26 +33,26 @@
       }
     ],
     "latest_item_at": null,
-    "sha256": "abb8445bb6c910006a0b331d79036a2c28a23750aef98ff2efc102bb57df7f66",
+    "sha256": "8b65ad3eba56ade688e81bba16bd41ba845ac9bc0b759aace6c13477f6439909",
     "changed": true,
-    "last_content_change_at": "2026-12-27T05:47:24.306628+00:00",
+    "last_content_change_at": "2026-12-28T06:38:33.125132+00:00",
     "freshness": "unknown",
     "content": "valid",
-    "last_success_at": "2026-12-27T05:47:24.306628+00:00",
+    "last_success_at": "2026-12-28T06:38:33.125132+00:00",
     "alert_streaks": {},
     "http_status": 200,
     "final_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=1"
   },
   "cisa-kev": {
     "id": "cisa-kev",
-    "checked_at": "2026-12-27T13:20:14.282726+00:00",
+    "checked_at": "2026-12-28T06:38:33.125132+00:00",
     "check_origin": "github-actions",
     "alerts": [],
-    "run_id": "52114638295",
-    "next_due_at": "2026-12-28T00:00:00+00:00",
+    "run_id": "52241043548",
+    "next_due_at": "2026-12-28T12:00:00+00:00",
     "request_attempts": [
       {
-        "started_at": "2026-12-27T13:20:14.297109+00:00",
+        "started_at": "2026-12-28T06:38:33.280761+00:00",
         "requested_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
         "route": "direct",
         "timeout_seconds": 120,
@@ -63,8 +63,8 @@
         "bytes_read": 2012516,
         "body_file": "evidence/cisa-kev/attempt-1.response",
         "body_sha256": "a3f9e35384b410faf0a31248ec922163be10495022af76ba2086c2890a20ca4b",
-        "at": "2026-12-27T13:20:14.465725+00:00",
-        "elapsed_ms": 169
+        "at": "2026-12-28T06:38:33.713912+00:00",
+        "elapsed_ms": 433
       }
     ],
     "access": "reachable",
@@ -93,21 +93,21 @@
     "last_content_change_at": "2026-12-24T06:07:52.014969+00:00",
     "freshness": "within-window",
     "content": "valid",
-    "last_success_at": "2026-12-27T13:20:14.282726+00:00",
+    "last_success_at": "2026-12-28T06:38:33.125132+00:00",
     "alert_streaks": {},
     "http_status": 200,
     "final_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
   "unit42": {
     "id": "unit42",
-    "checked_at": "2026-12-27T13:20:14.282726+00:00",
+    "checked_at": "2026-12-28T06:38:33.125132+00:00",
     "check_origin": "github-actions",
     "alerts": [],
-    "run_id": "52114638295",
-    "next_due_at": "2026-12-28T00:00:00+00:00",
+    "run_id": "52241043548",
+    "next_due_at": "2026-12-28T12:00:00+00:00",
     "request_attempts": [
       {
-        "started_at": "2026-12-27T13:20:14.490621+00:00",
+        "started_at": "2026-12-28T06:38:33.733517+00:00",
         "requested_url": "https://unit42.paloaltonetworks.com/feed/",
         "route": "direct",
         "timeout_seconds": 25,
@@ -118,8 +118,8 @@
         "bytes_read": 23865,
         "body_file": "evidence/unit42/attempt-1.response",
         "body_sha256": "aa33516635fe633c98eb4f334cc9ea58c7ed8cfdb21ac20c4f2208904e73378a",
-        "at": "2026-12-27T13:20:14.563820+00:00",
-        "elapsed_ms": 73
+        "at": "2026-12-28T06:38:33.861544+00:00",
+        "elapsed_ms": 128
       }
     ],
     "access": "reachable",
@@ -145,21 +145,21 @@
     "last_content_change_at": "2026-12-24T06:07:52.014969+00:00",
     "freshness": "within-window",
     "content": "valid",
-    "last_success_at": "2026-12-27T13:20:14.282726+00:00",
+    "last_success_at": "2026-12-28T06:38:33.125132+00:00",
     "alert_streaks": {},
     "http_status": 200,
     "final_url": "https://unit42.paloaltonetworks.com/feed/"
   },
   "talos": {
     "id": "talos",
-    "checked_at": "2026-12-27T13:20:14.282726+00:00",
+    "checked_at": "2026-12-28T06:38:33.125132+00:00",
     "check_origin": "github-actions",
     "alerts": [],
-    "run_id": "52114638295",
-    "next_due_at": "2026-12-28T00:00:00+00:00",
+    "run_id": "52241043548",
+    "next_due_at": "2026-12-28T12:00:00+00:00",
     "request_attempts": [
       {
-        "started_at": "2026-12-27T13:20:14.565322+00:00",
+        "started_at": "2026-12-28T06:38:33.862758+00:00",
         "requested_url": "https://blog.talosintelligence.com/rss/",
         "route": "direct",
         "timeout_seconds": 25,
@@ -169,9 +169,9 @@
         "outcome": "received",
         "bytes_read": 590683,
         "body_file": "evidence/talos/attempt-1.response",
-        "body_sha256": "08040a4f4fe41e68840a31572e5052579a3b333b9b12a0dd280dfa3fdf824360",
-        "at": "2026-12-27T13:20:14.663264+00:00",
-        "elapsed_ms": 98
+        "body_sha256": "eb45904e2f2101dc07db3a48e92d0a5531c147ad063eae7ac7a9449af33d1c28",
+        "at": "2026-12-28T06:38:33.990562+00:00",
+        "elapsed_ms": 128
       }
     ],
     "access": "reachable",
@@ -192,26 +192,26 @@
       }
     ],
     "latest_item_at": "2026-12-17T19:00:00+00:00",
-    "sha256": "08040a4f4fe41e68840a31572e5052579a3b333b9b12a0dd280dfa3fdf824360",
+    "sha256": "eb45904e2f2101dc07db3a48e92d0a5531c147ad063eae7ac7a9449af33d1c28",
     "changed": true,
-    "last_content_change_at": "2026-12-27T13:20:14.282726+00:00",
+    "last_content_change_at": "2026-12-28T06:38:33.125132+00:00",
     "freshness": "within-window",
     "content": "valid",
-    "last_success_at": "2026-12-27T13:20:14.282726+00:00",
+    "last_success_at": "2026-12-28T06:38:33.125132+00:00",
     "alert_streaks": {},
     "http_status": 200,
     "final_url": "https://blog.talosintelligence.com/rss/"
   },
   "checkpoint": {
     "id": "checkpoint",
-    "checked_at": "2026-12-27T13:20:14.282726+00:00",
+    "checked_at": "2026-12-28T06:38:33.125132+00:00",
     "check_origin": "github-actions",
     "alerts": [],
-    "run_id": "52114638295",
-    "next_due_at": "2026-12-28T00:00:00+00:00",
+    "run_id": "52241043548",
+    "next_due_at": "2026-12-28T12:00:00+00:00",
     "request_attempts": [
       {
-        "started_at": "2026-12-27T13:20:14.669589+00:00",
+        "started_at": "2026-12-28T06:38:33.995228+00:00",
         "requested_url": "https://research.checkpoint.com/feed/",
         "route": "direct",
         "timeout_seconds": 25,
@@ -222,8 +222,8 @@
         "bytes_read": 399993,
         "body_file": "evidence/checkpoint/attempt-1.response",
         "body_sha256": "39b9a7cb500936f0d98fb8ee4912a65b1f7519b6ec3e0b264a8629ce30f2b4e5",
-        "at": "2026-12-27T13:20:14.889930+00:00",
-        "elapsed_ms": 220
+        "at": "2026-12-28T06:38:34.164532+00:00",
+        "elapsed_ms": 169
       }
     ],
     "access": "reachable",
@@ -249,21 +249,21 @@
     "last_content_change_at": "2026-12-25T13:49:22.471140+00:00",
     "freshness": "within-window",
     "content": "valid",
-    "last_success_at": "2026-12-27T13:20:14.282726+00:00",
+    "last_success_at": "2026-12-28T06:38:33.125132+00:00",
     "alert_streaks": {},
     "http_status": 200,
     "final_url": "https://research.checkpoint.com/feed/"
   },
   "dfir-report": {
     "id": "dfir-report",
-    "checked_at": "2026-12-27T05:47:24.306628+00:00",
+    "checked_at": "2026-12-28T06:38:33.125132+00:00",
     "check_origin": "github-actions",
     "alerts": [],
-    "run_id": "52064754976",
-    "next_due_at": "2026-12-28T00:00:00+00:00",
+    "run_id": "52241043548",
+    "next_due_at": "2026-12-29T00:00:00+00:00",
     "request_attempts": [
       {
-        "started_at": "2026-12-27T05:47:24.989619+00:00",
+        "started_at": "2026-12-28T06:38:34.169777+00:00",
         "requested_url": "https://thedfirreport.com/feed/",
         "route": "direct",
         "timeout_seconds": 25,
@@ -274,8 +274,8 @@
         "bytes_read": 14161,
         "body_file": "evidence/dfir-report/attempt-1.response",
         "body_sha256": "edcbb0b98e125335707986952633cad946fd4a9fbe278ad86fa8221e114ed6f3",
-        "at": "2026-12-27T05:47:25.083611+00:00",
-        "elapsed_ms": 94
+        "at": "2026-12-28T06:38:34.270217+00:00",
+        "elapsed_ms": 100
       }
     ],
     "access": "reachable",
@@ -301,7 +301,7 @@
     "last_content_change_at": "2026-12-22T00:37:56.673851+00:00",
     "freshness": "within-window",
     "content": "valid",
-    "last_success_at": "2026-12-27T05:47:24.306628+00:00",
+    "last_success_at": "2026-12-28T06:38:33.125132+00:00",
     "alert_streaks": {},
     "http_status": 200,
     "final_url": "https://thedfirreport.com/feed/"
@@ -310,7 +310,7 @@
     "id": "threatfox",
     "check_origin": "local",
     "alerts": [],
-    "evaluated_at": "2026-12-27T22:17:59.697479+00:00",
+    "evaluated_at": "2026-12-28T06:38:33.125132+00:00",
     "access": "needs-auth-or-access-review",
     "content": "not-checked",
     "freshness": "unknown"
@@ -319,7 +319,7 @@
     "id": "urlhaus",
     "check_origin": "local",
     "alerts": [],
-    "evaluated_at": "2026-12-27T22:17:59.697479+00:00",
+    "evaluated_at": "2026-12-28T06:38:33.125132+00:00",
     "access": "needs-auth-or-access-review",
     "content": "not-checked",
     "freshness": "unknown"
@@ -328,21 +328,21 @@
     "id": "malwarebazaar",
     "check_origin": "local",
     "alerts": [],
-    "evaluated_at": "2026-12-27T22:17:59.697479+00:00",
+    "evaluated_at": "2026-12-28T06:38:33.125132+00:00",
     "access": "needs-auth-or-access-review",
     "content": "not-checked",
     "freshness": "unknown"
   },
   "openphish": {
     "id": "openphish",
-    "checked_at": "2026-12-27T13:20:14.282726+00:00",
+    "checked_at": "2026-12-28T06:38:33.125132+00:00",
     "check_origin": "github-actions",
     "alerts": [],
-    "run_id": "52114638295",
-    "next_due_at": "2026-12-28T00:00:00+00:00",
+    "run_id": "52241043548",
+    "next_due_at": "2026-12-28T12:00:00+00:00",
     "request_attempts": [
       {
-        "started_at": "2026-12-27T13:20:14.895428+00:00",
+        "started_at": "2026-12-28T06:38:34.271070+00:00",
         "requested_url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
         "route": "direct",
         "timeout_seconds": 25,
@@ -350,38 +350,38 @@
         "final_url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
         "content_type": "text/plain; charset=utf-8",
         "outcome": "received",
-        "bytes_read": 13863,
+        "bytes_read": 11306,
         "body_file": "evidence/openphish/attempt-1.response",
-        "body_sha256": "738c881e8082815e3adaf946b2e6b4cd87977b5fcc45ccf4dffc2418b7771bdc",
-        "at": "2026-12-27T13:20:14.925645+00:00",
-        "elapsed_ms": 30
+        "body_sha256": "4475ee2281e5a175d8168bb00b01c29ea1118cf8aeea40a180201800e1c481a4",
+        "at": "2026-12-28T06:38:34.304010+00:00",
+        "elapsed_ms": 33
       }
     ],
     "access": "reachable",
     "consecutive_failures": 0,
-    "count": 273,
+    "count": 235,
     "samples": [],
     "latest_item_at": null,
-    "sha256": "738c881e8082815e3adaf946b2e6b4cd87977b5fcc45ccf4dffc2418b7771bdc",
+    "sha256": "4475ee2281e5a175d8168bb00b01c29ea1118cf8aeea40a180201800e1c481a4",
     "changed": true,
-    "last_content_change_at": "2026-12-27T13:20:14.282726+00:00",
+    "last_content_change_at": "2026-12-28T06:38:33.125132+00:00",
     "freshness": "unknown",
     "content": "valid",
-    "last_success_at": "2026-12-27T13:20:14.282726+00:00",
+    "last_success_at": "2026-12-28T06:38:33.125132+00:00",
     "alert_streaks": {},
     "http_status": 200,
     "final_url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt"
   },
   "tweetfeed": {
     "id": "tweetfeed",
-    "checked_at": "2026-12-27T22:17:59.697479+00:00",
+    "checked_at": "2026-12-28T06:38:33.125132+00:00",
     "check_origin": "github-actions",
     "alerts": [],
-    "run_id": "52180013160",
-    "next_due_at": "2026-12-28T00:00:00+00:00",
+    "run_id": "52241043548",
+    "next_due_at": "2026-12-28T12:00:00+00:00",
     "request_attempts": [
       {
-        "started_at": "2026-12-27T22:17:59.712261+00:00",
+        "started_at": "2026-12-28T06:38:34.304945+00:00",
         "requested_url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv",
         "route": "direct",
         "timeout_seconds": 25,
@@ -389,87 +389,87 @@
         "final_url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv",
         "content_type": "text/plain; charset=utf-8",
         "outcome": "received",
-        "bytes_read": 296764,
+        "bytes_read": 234026,
         "body_file": "evidence/tweetfeed/attempt-1.response",
-        "body_sha256": "f3a6cec9935217c72a9730c8111dcb5636268676186ce749b5314fd4908594ae",
-        "at": "2026-12-27T22:17:59.897563+00:00",
-        "elapsed_ms": 185
+        "body_sha256": "833802aceb262ff3ac8ecc2958c9a7df1207b612094033758b309ed096b9506f",
+        "at": "2026-12-28T06:38:34.425995+00:00",
+        "elapsed_ms": 121
       }
     ],
     "access": "reachable",
     "consecutive_failures": 0,
-    "count": 2443,
+    "count": 1915,
     "samples": [
       {
         "type": "url",
-        "value": "hxxp://64[.]83[.]25[.]179",
-        "reported_at": "2026-12-27 19:26:22",
-        "reporter": "Tuxxin",
+        "value": "hxxp://23[.]27[.]26[.]130",
+        "reported_at": "2026-12-28 06:17:26",
+        "reporter": "suyog41",
         "tags": [],
-        "reference": "https://x.com/Tuxxin/status/2137268872298234181",
+        "reference": "https://x.com/suyog41/status/2137432717835026665",
         "observed_at": null,
         "current_validity": "unknown",
         "validation_error": null
       },
       {
-        "type": "url",
-        "value": "hxxp://50[.]114[.]59[.]16",
-        "reported_at": "2026-12-27 19:26:22",
-        "reporter": "Tuxxin",
+        "type": "ip",
+        "value": "23[.]27[.]26[.]130",
+        "reported_at": "2026-12-28 06:17:26",
+        "reporter": "suyog41",
         "tags": [],
-        "reference": "https://x.com/Tuxxin/status/2137268872298234181",
+        "reference": "https://x.com/suyog41/status/2137432717835026665",
         "observed_at": null,
         "current_validity": "unknown",
         "validation_error": null
       },
       {
-        "type": "url",
-        "value": "hxxp://192[.]241[.]169[.]77",
-        "reported_at": "2026-12-27 19:26:22",
-        "reporter": "Tuxxin",
+        "type": "sha256",
+        "value": "496402485ac282b44d463ce3e8c8409b6d8774ba79b1a31057f0443c74196f67",
+        "reported_at": "2026-12-28 06:17:26",
+        "reporter": "suyog41",
         "tags": [],
-        "reference": "https://x.com/Tuxxin/status/2137268872298234181",
+        "reference": "https://x.com/suyog41/status/2137432717835026665",
         "observed_at": null,
         "current_validity": "unknown",
         "validation_error": null
       }
     ],
-    "latest_item_at": "2026-12-27T19:26:22+00:00",
-    "sha256": "f3a6cec9935217c72a9730c8111dcb5636268676186ce749b5314fd4908594ae",
+    "latest_item_at": "2026-12-28T06:17:26+00:00",
+    "sha256": "833802aceb262ff3ac8ecc2958c9a7df1207b612094033758b309ed096b9506f",
     "changed": true,
-    "last_content_change_at": "2026-12-27T22:17:59.697479+00:00",
+    "last_content_change_at": "2026-12-28T06:38:33.125132+00:00",
     "freshness": "within-window",
     "content": "valid",
-    "last_success_at": "2026-12-27T22:17:59.697479+00:00",
+    "last_success_at": "2026-12-28T06:38:33.125132+00:00",
     "indicator_types": {
-      "url": 1097,
-      "ip": 378,
-      "domain": 708,
-      "sha256": 199,
-      "md5": 61
+      "domain": 568,
+      "url": 840,
+      "sha256": 174,
+      "ip": 277,
+      "md5": 56
     },
     "time_basis": "report-time",
     "upstream_status_counts": {},
-    "reference_count": 2443,
-    "total_record_count": 2443,
+    "reference_count": 1915,
+    "total_record_count": 1915,
     "rejected_record_count": 0,
     "rejected_samples": [],
-    "record_count": 2443,
-    "unique_indicator_count": 2365,
+    "record_count": 1915,
+    "unique_indicator_count": 1871,
     "alert_streaks": {},
     "http_status": 200,
     "final_url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv"
   },
   "c2intel": {
     "id": "c2intel",
-    "checked_at": "2026-12-27T05:47:24.306628+00:00",
+    "checked_at": "2026-12-28T06:38:33.125132+00:00",
     "check_origin": "github-actions",
     "alerts": [],
-    "run_id": "52064754976",
-    "next_due_at": "2026-12-28T00:00:00+00:00",
+    "run_id": "52241043548",
+    "next_due_at": "2026-12-29T00:00:00+00:00",
     "request_attempts": [
       {
-        "started_at": "2026-12-27T05:47:25.183490+00:00",
+        "started_at": "2026-12-28T06:38:34.451670+00:00",
         "requested_url": "https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/IPC2s-30day.csv",
         "route": "direct",
         "timeout_seconds": 25,
@@ -477,16 +477,16 @@
         "final_url": "https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/IPC2s-30day.csv",
         "content_type": "text/plain; charset=utf-8",
         "outcome": "received",
-        "bytes_read": 8418,
+        "bytes_read": 8331,
         "body_file": "evidence/c2intel/attempt-1.response",
-        "body_sha256": "c0501b5a16f8a2bae81c6b0d3fad67e36e71c306c6d9e5bfaba5b180b7472ab4",
-        "at": "2026-12-27T05:47:25.206912+00:00",
-        "elapsed_ms": 23
+        "body_sha256": "7dc7819bde0defbf6dbfed049ae749eeb482651ecb2c0ffa3ca8b0edeb292950",
+        "at": "2026-12-28T06:38:34.523807+00:00",
+        "elapsed_ms": 72
       }
     ],
     "access": "reachable",
     "consecutive_failures": 0,
-    "count": 199,
+    "count": 197,
     "samples": [
       {
         "type": "ip",
@@ -511,39 +511,39 @@
       }
     ],
     "latest_item_at": null,
-    "sha256": "c0501b5a16f8a2bae81c6b0d3fad67e36e71c306c6d9e5bfaba5b180b7472ab4",
+    "sha256": "7dc7819bde0defbf6dbfed049ae749eeb482651ecb2c0ffa3ca8b0edeb292950",
     "changed": true,
-    "last_content_change_at": "2026-12-27T05:47:24.306628+00:00",
+    "last_content_change_at": "2026-12-28T06:38:33.125132+00:00",
     "freshness": "unknown",
     "content": "valid",
-    "last_success_at": "2026-12-27T05:47:24.306628+00:00",
+    "last_success_at": "2026-12-28T06:38:33.125132+00:00",
     "indicator_types": {
-      "ip": 199
+      "ip": 197
     },
     "time_basis": "not-provided",
     "upstream_status_counts": {},
     "reference_count": 0,
-    "total_record_count": 199,
+    "total_record_count": 197,
     "rejected_record_count": 0,
     "rejected_samples": [],
-    "record_count": 199,
-    "unique_indicator_count": 199,
+    "record_count": 197,
+    "unique_indicator_count": 197,
     "alert_streaks": {},
     "http_status": 200,
     "final_url": "https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/IPC2s-30day.csv"
   },
   "feodo": {
     "id": "feodo",
-    "checked_at": "2026-12-27T05:47:24.306628+00:00",
+    "checked_at": "2026-12-28T06:38:33.125132+00:00",
     "check_origin": "github-actions",
     "alerts": [
       "review-freshness"
     ],
-    "run_id": "52064754976",
-    "next_due_at": "2026-12-28T00:00:00+00:00",
+    "run_id": "52241043548",
+    "next_due_at": "2026-12-29T00:00:00+00:00",
     "request_attempts": [
       {
-        "started_at": "2026-12-27T05:47:25.208894+00:00",
+        "started_at": "2026-12-28T06:38:34.525309+00:00",
         "requested_url": "https://feodotracker.abuse.ch/downloads/ipblocklist.json",
         "route": "direct",
         "timeout_seconds": 25,
@@ -554,8 +554,8 @@
         "bytes_read": 1763,
         "body_file": "evidence/feodo/attempt-1.response",
         "body_sha256": "ef1c98c807014247b232483e542b5deadb1b8738d30a072f2e2b154b05ebda52",
-        "at": "2026-12-27T05:47:25.373904+00:00",
-        "elapsed_ms": 165
+        "at": "2026-12-28T06:38:34.606309+00:00",
+        "elapsed_ms": 81
       }
     ],
     "access": "reachable",
@@ -599,7 +599,7 @@
     "last_content_change_at": "2026-11-09T14:43:01.994037+00:00",
     "freshness": "review",
     "content": "valid",
-    "last_success_at": "2026-12-27T05:47:24.306628+00:00",
+    "last_success_at": "2026-12-28T06:38:33.125132+00:00",
     "indicator_types": {
       "ip": 5
     },
@@ -615,7 +615,7 @@
     "record_count": 5,
     "unique_indicator_count": 5,
     "alert_streaks": {
-      "review-freshness": 49
+      "review-freshness": 50
     },
     "incident_id": "feodo:2026-11-09T14:43:01.994037+00:00",
     "http_status": 200,
@@ -623,14 +623,14 @@
   },
   "circl": {
     "id": "circl",
-    "checked_at": "2026-12-27T05:47:24.306628+00:00",
+    "checked_at": "2026-12-28T06:38:33.125132+00:00",
     "check_origin": "github-actions",
     "alerts": [],
-    "run_id": "52064754976",
-    "next_due_at": "2026-12-28T00:00:00+00:00",
+    "run_id": "52241043548",
+    "next_due_at": "2026-12-29T00:00:00+00:00",
     "request_attempts": [
       {
-        "started_at": "2026-12-27T05:47:25.374270+00:00",
+        "started_at": "2026-12-28T06:38:34.606634+00:00",
         "requested_url": "https://vulnerability.circl.lu/api/vulnerability/CVE-2024-3400",
         "route": "direct",
         "timeout_seconds": 25,
@@ -641,8 +641,8 @@
         "bytes_read": 12044,
         "body_file": "evidence/circl/attempt-1.response",
         "body_sha256": "4f173b1a5a982fb4c8916e287beada6b4ad01e8b2ba18ec96f9655ebe2fc1759",
-        "at": "2026-12-27T05:47:25.915148+00:00",
-        "elapsed_ms": 541
+        "at": "2026-12-28T06:38:35.139081+00:00",
+        "elapsed_ms": 532
       }
     ],
     "access": "reachable",
@@ -655,7 +655,7 @@
     "last_content_change_at": "2026-11-09T14:43:01.994037+00:00",
     "freshness": "unknown",
     "content": "valid",
-    "last_success_at": "2026-12-27T05:47:24.306628+00:00",
+    "last_success_at": "2026-12-28T06:38:33.125132+00:00",
     "alert_streaks": {},
     "http_status": 200,
     "final_url": "https://vulnerability.circl.lu/api/vulnerability/CVE-2024-3400"
@@ -664,7 +664,7 @@
     "id": "paloalto-psirt",
     "check_origin": "local",
     "alerts": [],
-    "evaluated_at": "2026-12-27T22:17:59.697479+00:00",
+    "evaluated_at": "2026-12-28T06:38:33.125132+00:00",
     "access": "manual-reference",
     "content": "not-checked",
     "freshness": "unknown"
