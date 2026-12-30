@@ -102,5 +102,38 @@
       "live_check_passed": true,
       "finished_at": "2026-11-17T08:59:30.498755+00:00"
     }
+  },
+  {
+    "id": "c2intel-large-count-change-20261230",
+    "source_id": "c2intel",
+    "task_id": "8b383bba6c131b41754b",
+    "incident_id": "c2intel:2026-12-30T06:31:53.436745+00:00",
+    "run_id": "52695354593",
+    "reviewed_by": "Hermes",
+    "reviewed_on": "2026-12-30",
+    "reasons": [
+      "large-count-change"
+    ],
+    "problem_key": [
+      [
+        "large-count-change"
+      ],
+      null,
+      200
+    ],
+    "trigger_count": 1,
+    "evidence": [
+      "https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/IPC2s-30day.csv (Actions run 52695354593: HTTP 200, text/plain, 21609 bytes, count 512)",
+      "Previous Actions run 52470442699 (2026-12-29 07:10 UTC): count 193, 8161 bytes",
+      "hermes-cloud auxiliary recheck 2026-12-30: current master file = 513 lines (1 header + 512 data rows); header '#ip,ioc' unchanged; all 512 rows valid IPv4; labels all 'Possible Cobaltstrike C2 IP'; 512 unique IPs; 0 empty labels; 0 malformed rows",
+      "Upstream commit history: feeds/IPC2s-30day.csv grew ~190 rows (Dec 29 14:41 UTC) -> ~441 (Dec 29 21:28 UTC) -> ~500 (Dec 29 22:51 UTC) -> 512 (Dec 30 02:41 UTC) via 'daily update' commits"
+    ],
+    "decision": "Normal upstream data change, not a checker defect or format change. C2IntelFeeds added a large batch of new 'Possible Cobaltstrike C2 IP' entries to IPC2s-30day.csv between Dec 29 21:28 UTC and Dec 30 02:41 UTC, growing from ~190 to 512 IPs (2.65x). Header (#ip,ioc), label wording, and per-row structure are unchanged; the c2-csv parser validated all 512 rows (0 rejected, 512 unique valid IPv4). No code change needed.",
+    "why": "large-count-change fires when count/previous > 2; 512/193 = 2.65 > 2. Upstream commit history confirms the growth is real and format-compatible, not a parser misread. Per maintenance.md, a normal data entry count change is a review clue, not proof of failure.",
+    "changes": [],
+    "validation": "python3 -m unittest discover -s tests -> 61 tests passed. Auxiliary direct fetch of current master file confirms 512 valid unique IPv4 rows with unchanged #ip,ioc header. No code changes; Actions promotion for the reviewed outcome is offline-only (tests + scope gate), no live recheck required.",
+    "uncertainty": "Upstream labels all 512 entries 'Possible Cobaltstrike C2 IP' (not independently verified as active C2). The 30-day window is an upstream claim with no per-row timestamps. The large batch may be a one-off upstream re-scan.",
+    "outcome": "reviewed",
+    "execution_environment": "hermes-cloud"
   }
 ]
