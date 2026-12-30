@@ -1,26 +1,4 @@
 {
   "schema_version": 2,
-  "tasks": [
-    {
-      "source_id": "c2intel",
-      "task_id": "8b383bba6c131b41754b",
-      "incident_id": "c2intel:2026-12-30T06:31:53.436745+00:00",
-      "run_id": "52695354593",
-      "reasons": [
-        "large-count-change"
-      ],
-      "problem_key": [
-        [
-          "large-count-change"
-        ],
-        null,
-        200
-      ],
-      "checked_at": "2026-12-30T06:31:53.436745+00:00",
-      "last_reviewed_on": null,
-      "error": null,
-      "consecutive_problem_checks": 1,
-      "action": "review"
-    }
-  ]
+  "tasks": []
 }
