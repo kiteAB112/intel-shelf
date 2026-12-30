@@ -134,6 +134,13 @@
     "validation": "python3 -m unittest discover -s tests -> 61 tests passed. Auxiliary direct fetch of current master file confirms 512 valid unique IPv4 rows with unchanged #ip,ioc header. No code changes; Actions promotion for the reviewed outcome is offline-only (tests + scope gate), no live recheck required.",
     "uncertainty": "Upstream labels all 512 entries 'Possible Cobaltstrike C2 IP' (not independently verified as active C2). The 30-day window is an upstream claim with no per-row timestamps. The large batch may be a one-off upstream re-scan.",
     "outcome": "reviewed",
-    "execution_environment": "hermes-cloud"
+    "execution_environment": "hermes-cloud",
+    "actions_validation": {
+      "code_sha": "90b5756b3600d47ad6dcd3a9dedd1c4ed2c98352",
+      "workflow_url": "https://github.com/kiteAB112/intel-shelf/actions/runs/52699270738",
+      "tests_passed": true,
+      "live_check_passed": true,
+      "finished_at": "2026-12-30T07:00:54.225989+00:00"
+    }
   }
 ]
